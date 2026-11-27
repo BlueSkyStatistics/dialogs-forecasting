@@ -90,7 +90,7 @@ BSkyFormat(BSkyRes)
                     allow_spaces:true,
                     type: "character",
                     placeholder: "",
-                    style: "ml-4 mb-2",
+                    style: "ms-4 mb-2",
                     extraction: "TextAsIs",
                     value: ""
                 })
@@ -104,7 +104,7 @@ BSkyFormat(BSkyRes)
                     placeholder: "",
                     extraction: "TextAsIs",
                     type: "character",
-                    style: "ml-4 mb-2",
+                    style: "ms-4 mb-2",
                     value: ""
                 })
             },
@@ -119,7 +119,7 @@ BSkyFormat(BSkyRes)
                     min: 1,
                     max: 9999999,
                     step: 1,
-                    style: "ml-5 mb-2",
+                    style: "ms-5 mb-2",
                     value: 1,
                     extraction: "NoPrefix|UseComma"
                 })
@@ -131,7 +131,7 @@ BSkyFormat(BSkyRes)
                     min: 0,
                     max: 100,
                     step: 5,
-                    style: "ml-1",
+                    style: "ms-1",
                     value: 95,
                     extraction: "NoPrefix|UseComma"
                 })
@@ -142,7 +142,7 @@ BSkyFormat(BSkyRes)
                     no: 'predictedValsDatasetName',
                     label: automatedARIMA.t('predictedValsDatasetName'),
                     placeholder: "",
-                    style: "ml-4 mb-2",
+                    style: "ms-4 mb-2",
                     type: "character",
                     extraction: "TextAsIs",
                 })
@@ -161,7 +161,7 @@ BSkyFormat(BSkyRes)
                     extraction: "NoPrefix|UseComma"
                 })
             },
-            Boxtest: { el: new checkbox(config, { label: automatedARIMA.t('Boxtest'), no: "Boxtest", extraction: "Boolean", style: "ml-3" }) },
+            Boxtest: { el: new checkbox(config, { label: automatedARIMA.t('Boxtest'), no: "Boxtest", extraction: "Boolean", style: "ms-3" }) },
         };
         var arimaOptions = {
             el: new optionsVar(config, {
