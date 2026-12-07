@@ -106,7 +106,7 @@ BSkyFormat(BSkyRes)
                     min: 1,
                     max: 9999999,
                     step: 1,
-                    style: "ml-5",
+                    style: "ms-5",
                     value: 1,
                     extraction: "NoPrefix|UseComma"
                 })
@@ -118,7 +118,7 @@ BSkyFormat(BSkyRes)
                     min: 0,
                     max: 100,
                     step: 5,
-                    style: "ml-1",
+                    style: "ms-1",
                     value: 95,
                     extraction: "NoPrefix|UseComma"
                 })
@@ -148,7 +148,7 @@ BSkyFormat(BSkyRes)
                     extraction: "NoPrefix|UseComma"
                 })
             },
-            Boxtest: { el: new checkbox(config, { label: holtWintersNonSeasonal.t('Boxtest'), no: "Boxtest", extraction: "Boolean", style: "ml-3" }) },
+            Boxtest: { el: new checkbox(config, { label: holtWintersNonSeasonal.t('Boxtest'), no: "Boxtest", extraction: "Boolean", style: "ms-3" }) },
         };
         var holtNonSeasonalOptions = {
             el: new optionsVar(config, {
